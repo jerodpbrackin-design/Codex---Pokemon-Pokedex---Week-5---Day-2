@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="getPokemon.js" defer></script>
+  </head>
+
+  <body>
+    <h3 class="title">Pokémon Pokedex Information</h3>
+    <div class="search-box">
+      <input
+        id="pokemonName"
+        type="text"
+        placeholder="Enter Pokémon name (e.g. pikachu)"
+      />
+      <button onclick="getPokemon()">Get Pokémon Info</button>
+    </div>
+    <div class="results hidden" id="resultsCard">
+      <table>
+        <tbody id="pokemonDataTable"></tbody>
+      </table>
+    </div>
+  </body>
+</html>
